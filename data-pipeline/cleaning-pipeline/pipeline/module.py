@@ -78,6 +78,11 @@ def pycsv_ready(input_file_path, output_file_path, *args):
             else:
                 outfile.write(line)
 
+def final_message():
+    if untitled_score_Gold_10k and untitled_rev_Gold10k:
+        print("Successful Execution.")
+    else:
+        print("Warning. Missing Files.")
 
 # Definition of file paths
 
